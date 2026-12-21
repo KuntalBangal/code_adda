@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="code_ADDA logo"><rect width="64" height="64" rx="14" fill="#6b0f0f"/><g transform="translate(8,8) scale(0.48)">
+<path d="M22 6 H78 A18 18 0 0 1 96 24 V60 A18 18 0 0 1 78 78 H58 L36 96 L38 78 H22 A18 18 0 0 1 4 60 V24 A18 18 0 0 1 22 6 Z" fill="#f2ead8"/>
+<path d="M38 29 L22 42 L38 55" fill="none" stroke="#6b0f0f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 29 L78 42 L62 55" fill="none" stroke="#6b0f0f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 24 L46 60" fill="none" stroke="#d23a3a" stroke-width="7" stroke-linecap="round"/></g></svg>

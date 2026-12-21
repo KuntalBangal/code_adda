@@ -1,0 +1,19 @@
+/* Navbar logo - change the height number to resize the logo */
+nav .logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0;
+  gap: 0;
+  text-decoration: none;
+}
+nav .logo img {
+  display: block;
+  height: 40px;
+  width: auto;
+  transition: transform 0.2s ease;
+}
+nav .logo:hover img { transform: scale(1.04); }
+nav .logo:focus-visible { outline: 3px solid #6b0f0f; outline-offset: 4px; border-radius: 8px; }
+@media (max-width: 860px) { nav .logo img { height: 34px; } }
+@media (max-width: 520px) { nav .logo img { height: 28px; } }
